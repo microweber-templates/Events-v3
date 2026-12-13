@@ -88,6 +88,12 @@ jobs:
           class ScreenshotLayoutsTest extends DuskModuleScreenshots
           {
               public \$template_name = '${T}';
+              // Only the main install/marketplace screenshot is per-template; the
+              // ~30min base layout/module screenshot loops write to engine/Base
+              // dirs (not this template's) and are shipped engine-wide instead,
+              // so no-op them here to keep each CI run fast.
+              public function it_creates_modules_screenshots(): void {}
+              public function it_creates_screenshots(): void {}
           }
           PHP
 
