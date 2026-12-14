@@ -17,7 +17,8 @@
         "base"
     ],
     "extra": {
-        "preview_url": "https://templates.microweber.com/events/public"
+        "preview_url": "https://templates.microweber.com/events/public",
+        "target-dir": "Events"
     },
-    "target-dir": "Events"
+    "license": "MIT"
 }
