@@ -11,7 +11,7 @@
 <body class="Events">
     <header class="site-header">
         <div class="wrap">
-            <a class="brand" href="#top">LEADERSHIP EVENT</a>
+            <a class="brand" href="#top"><b>LEADERSHIP<br>EVENT</b></a>
             <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span></button>
             <nav class="nav" id="site-nav" aria-label="Primary">
                 <a class="is-home" href="#top">Home</a>
@@ -286,37 +286,43 @@
                 <h2 class="kicker">Get Your <span>Tickets</span></h2>
                 <div class="tiers">
                     <article class="tier">
-                        <h3>Early Bird</h3>
-                        <p class="price">$640</p>
-                        <ul>
-                            <li>All-Day Coffee + Snacks</li>
-                            <li>After Party</li>
-                            <li>24/7 Support</li>
-                            <li>Quick group meetings for multiple teams</li>
-                        </ul>
-                        <a class="btn" href="#contact">Buy Tickets</a>
+                        <div class="cap">
+                            <h3>Early Bird</h3>
+                            <p class="price">$640</p>
+                        </div>
+                        <div class="tier-body">
+                            <p><i class="ico coffee"></i> All-Day Coffee + Snacks</p>
+                            <p><i class="ico game"></i> After Party</p>
+                            <p><i class="ico support"></i> 24/7 Support</p>
+                            <p class="plain">Quick group meetings for multiple teams</p>
+                            <a class="btn" href="#contact">Buy Tickets</a>
+                        </div>
                     </article>
                     <article class="tier">
-                        <h3>Gold</h3>
-                        <p class="price">$840</p>
-                        <ul>
-                            <li>All-Day Coffee + Snacks</li>
-                            <li>Group Meetings + After Party</li>
-                            <li>24/7 Support + Instant Chats</li>
-                            <li>Quick group meetings for multiple teams</li>
-                        </ul>
-                        <a class="btn" href="#contact">Buy Tickets</a>
+                        <div class="cap">
+                            <h3>Gold</h3>
+                            <p class="price">$840</p>
+                        </div>
+                        <div class="tier-body">
+                            <p><i class="ico coffee"></i> All-Day Coffee + Snacks</p>
+                            <p><i class="ico people"></i> Group Meetings + After Party</p>
+                            <p><i class="ico support"></i> 24/7 Support + Instant Chats</p>
+                            <p class="plain">Quick group meetings for multiple teams</p>
+                            <a class="btn" href="#contact">Buy Tickets</a>
+                        </div>
                     </article>
                     <article class="tier">
-                        <h3>Platinum</h3>
-                        <p class="price">$1,240</p>
-                        <ul>
-                            <li>Cashback $200</li>
-                            <li>Private Meetings + After Party</li>
-                            <li>24/7 Support + Instant Chats</li>
-                            <li>group talks and private chats for multiple teams</li>
-                        </ul>
-                        <a class="btn" href="#contact">Buy Tickets</a>
+                        <div class="cap">
+                            <h3>Platinum</h3>
+                            <p class="price">$1,240</p>
+                        </div>
+                        <div class="tier-body">
+                            <p><i class="ico money"></i> Cashback $200</p>
+                            <p><i class="ico people"></i> Private Meetings + After Party</p>
+                            <p><i class="ico support"></i> 24/7 Support + Instant Chats</p>
+                            <p class="plain">group talks and private chats for multiple teams</p>
+                            <a class="btn" href="#contact">Buy Tickets</a>
+                        </div>
                     </article>
                 </div>
             </div>
@@ -358,7 +364,15 @@
 
     <footer class="site-footer">
         <div class="wrap">
-            <a class="brand" href="#top">LEADERSHIP<br>EVENT</a>
+            <div class="foot-top">
+                <a class="brand" href="#top"><b>LEADERSHIP<br>EVENT</b></a>
+                <div class="socials">
+                    <a href="https://facebook.com/" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h-2a1 1 0 0 0-1 1v2h3l-.4 3H11v8H8v-8H6v-3h2V9a4 4 0 0 1 4-4h2v3z"/></svg></a>
+                    <a href="https://twitter.com/" aria-label="Twitter"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 7.4c-.6.3-1.2.4-1.9.5a3.2 3.2 0 0 0 1.4-1.8 6.4 6.4 0 0 1-2 .8 3.2 3.2 0 0 0-5.5 2.9A9 9 0 0 1 5 6.3a3.2 3.2 0 0 0 1 4.3 3.2 3.2 0 0 1-1.4-.4v.1a3.2 3.2 0 0 0 2.6 3.1 3.2 3.2 0 0 1-1.4.1 3.2 3.2 0 0 0 3 2.2A6.4 6.4 0 0 1 4 17.6 9 9 0 0 0 8.9 19c5.9 0 9.1-4.9 9.1-9.1v-.4A6.3 6.3 0 0 0 20 7.4z"/></svg></a>
+                    <a href="https://youtube.com/user/" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12.2s0-3.2-.4-4.6c-.2-.9-.9-1.6-1.8-1.8C18.2 5.4 12 5.4 12 5.4s-6.2 0-7.8.4c-.9.2-1.6.9-1.8 1.8C2 9 2 12.2 2 12.2s0 3.2.4 4.6c.2.9.9 1.6 1.8 1.8 1.6.4 7.8.4 7.8.4s6.2 0 7.8-.4c.9-.2 1.6-.9 1.8-1.8.4-1.4.4-4.6.4-4.6zM10 15.5v-6.6l5.2 3.3-5.2 3.3z"/></svg></a>
+                    <a href="https://linkedin.com/in/" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 9H4V20h2.5V9zM5.2 4A1.6 1.6 0 1 0 5.2 7.2 1.6 1.6 0 0 0 5.2 4zM20 20h-2.5v-5.6c0-1.6-.6-2.6-2-2.6-1 0-1.6.7-1.9 1.4-.1.2-.1.6-.1.9V20H11V9h2.4v1.5c.4-.7 1.3-1.8 3.2-1.8 2.3 0 4 1.5 4 4.8V20z"/></svg></a>
+                </div>
+            </div>
             <nav aria-label="Footer">
                 <a href="#top">Home</a>
                 <a href="#about">Blog</a>
