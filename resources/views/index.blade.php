@@ -11,10 +11,10 @@
 <body class="Events">
     <header class="site-header">
         <div class="wrap">
-            <a class="brand" href="#top">LEADERSHIP<br>EVENT</a>
-            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+            <a class="brand" href="#top">LEADERSHIP EVENT</a>
+            <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span></button>
             <nav class="nav" id="site-nav" aria-label="Primary">
-                <a href="#top">Home</a>
+                <a class="is-home" href="#top">Home</a>
                 <a href="#about">About</a>
                 <a href="#speakers">Speakers</a>
                 <a href="#schedules">Schedules</a>
@@ -31,31 +31,29 @@
             <div class="hero-overlay"></div>
             <div class="wrap hero-copy">
                 <h1><u>LEADERSHIP</u> CONFERENCE 2024</h1>
-                <div class="chips">
-                    <span class="chip">July 12 to 18, 2022</span>
-                    <span class="chip">Times Square, NY</span>
+                <div class="when">
+                    <span>July 12 to 18, 2022</span>
+                    <span>Times Square, NY</span>
                 </div>
+                <a class="down" href="#about" aria-label="Down">↓</a>
             </div>
             <div class="wrap highlights">
                 <article class="highlight">
                     <img src="{{ template_asset('img/leadership/highlight-2021.jpg') }}" alt="Audience in a darkened auditorium">
                     <div class="highlight-info">
                         <h2>2021 Highlights</h2>
-                        <a class="yt" href="https://www.youtube.com/microweber" aria-label="2021 Highlights video">▶</a>
                     </div>
                 </article>
                 <article class="highlight">
                     <img src="{{ template_asset('img/leadership/highlight-2022.jpg') }}" alt="Conference audience in a hall">
                     <div class="highlight-info">
                         <h2>2022 Highlights</h2>
-                        <a class="yt" href="https://www.youtube.com/microweber" aria-label="2022 Highlights video">▶</a>
                     </div>
                 </article>
                 <article class="highlight">
                     <img src="{{ template_asset('img/leadership/highlight-2023.jpg') }}" alt="Audience seated in a lecture hall">
                     <div class="highlight-info">
                         <h2>2023 Highlights</h2>
-                        <a class="yt" href="https://www.youtube.com/microweber" aria-label="2023 Highlights video">▶</a>
                     </div>
                 </article>
             </div>
@@ -89,7 +87,7 @@
 
         <section class="speakers" id="speakers">
             <div class="wrap">
-                <h2 class="kicker">Our <span>Speakers</span></h2>
+                <h2 class="kicker">Our <u>Speakers</u></h2>
                 <p class="intro">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut dolore</p>
                 <div class="speaker-grid">
                     <figure class="speaker featured">
