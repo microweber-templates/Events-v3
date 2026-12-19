@@ -6,7 +6,7 @@
     <title>LEADERSHIP EVENT</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&display=swap">
-    <link rel="stylesheet" href="{{ template_asset('css/events.css') }}?v=marks1">
+    <link rel="stylesheet" href="{{ template_asset('css/events.css') }}?v=cyan1">
     <link rel="stylesheet" href="/vendor/microweber-packages/frontend-assets-libs/mw-icons-mind/line/style.css">
     <link rel="stylesheet" href="/vendor/microweber-packages/frontend-assets-libs/mdi/css/materialdesignicons.min.css">
 </head>
@@ -134,7 +134,7 @@
 
         <section class="schedules" id="schedules">
             <div class="wrap">
-                <h2 class="kicker">Next <span>Schedules</span></h2>
+                <h2 class="kicker">Next <u>Schedules</u></h2>
                 <div class="days" role="tablist">
                     <button type="button" role="tab" aria-selected="true" data-day="one">Day One</button>
                     <button type="button" role="tab" aria-selected="false" data-day="two">Day Two</button>
@@ -153,8 +153,8 @@
                                     <img src="{{ template_asset('img/leadership/logan.jpg') }}" alt="">
                                     <div><strong>Logan Wilson</strong><p>CEO / Founder</p></div>
                                 </div>
-                                <span>9:00 - 9:45 AM</span>
-                                <span>Conference Hall 3</span>
+                                <span><i class="mw-micon-Clock-Forward"></i>9:00 - 9:45 AM</span>
+                                <span><i class="mw-micon-Calendar-4"></i>Conference Hall 3</span>
                             </div>
                         </div>
                     </article>
@@ -168,8 +168,8 @@
                                     <img src="{{ template_asset('img/leadership/natalie.jpg') }}" alt="">
                                     <div><strong>Natalie</strong><p>EVENT PLANNER</p></div>
                                 </div>
-                                <span>10:00 - 10:45 AM</span>
-                                <span>100-D Room</span>
+                                <span><i class="mw-micon-Clock-Forward"></i>10:00 - 10:45 AM</span>
+                                <span><i class="mw-micon-Calendar-4"></i>100-D Room</span>
                             </div>
                         </div>
                     </article>
@@ -183,8 +183,8 @@
                                     <img src="{{ template_asset('img/leadership/thomas.jpg') }}" alt="">
                                     <div><strong>Logan Wilson</strong><p>CEO / Founder</p></div>
                                 </div>
-                                <span>11:00 - 11:45 AM</span>
-                                <span>100-B Room</span>
+                                <span><i class="mw-micon-Clock-Forward"></i>11:00 - 11:45 AM</span>
+                                <span><i class="mw-micon-Calendar-4"></i>100-B Room</span>
                             </div>
                         </div>
                     </article>
@@ -201,8 +201,8 @@
                                     <img src="{{ template_asset('img/leadership/isabella.jpg') }}" alt="">
                                     <div><strong>Isabella</strong><p>EVENT MANAGER</p></div>
                                 </div>
-                                <span>9:00 - 9:45 AM</span>
-                                <span>Conference Hall 2</span>
+                                <span><i class="mw-micon-Clock-Forward"></i>9:00 - 9:45 AM</span>
+                                <span><i class="mw-micon-Calendar-4"></i>Conference Hall 2</span>
                             </div>
                         </div>
                     </article>
@@ -216,8 +216,8 @@
                                     <img src="{{ template_asset('img/leadership/samantha.jpg') }}" alt="">
                                     <div><strong>Samantha</strong><p>TOP LEVEL SPEAKER</p></div>
                                 </div>
-                                <span>9:00 - 9:45 AM</span>
-                                <span>Conference Hall 3</span>
+                                <span><i class="mw-micon-Clock-Forward"></i>9:00 - 9:45 AM</span>
+                                <span><i class="mw-micon-Calendar-4"></i>Conference Hall 3</span>
                             </div>
                         </div>
                     </article>
@@ -234,8 +234,8 @@
                                     <img src="{{ template_asset('img/leadership/isabella.jpg') }}" alt="">
                                     <div><strong>Isabella</strong><p>EVENT MANAGER</p></div>
                                 </div>
-                                <span>9:00 - 9:45 AM</span>
-                                <span>Conference Hall 1</span>
+                                <span><i class="mw-micon-Clock-Forward"></i>9:00 - 9:45 AM</span>
+                                <span><i class="mw-micon-Calendar-4"></i>Conference Hall 1</span>
                             </div>
                         </div>
                     </article>
@@ -249,8 +249,8 @@
                                     <img src="{{ template_asset('img/leadership/samantha.jpg') }}" alt="">
                                     <div><strong>Logan Wilson</strong><p>CEO / Founder</p></div>
                                 </div>
-                                <span>9:00 - 9:45 AM</span>
-                                <span>Conference Hall 3</span>
+                                <span><i class="mw-micon-Clock-Forward"></i>9:00 - 9:45 AM</span>
+                                <span><i class="mw-micon-Calendar-4"></i>Conference Hall 3</span>
                             </div>
                         </div>
                     </article>
@@ -263,8 +263,8 @@
                             <h3>After Party at the fullest</h3>
                             <p>There is a plenty of great HTML CSS templates available at TemplateMo.com website for your businesses. You can download, edit and use any template for any purpose. Please let us know your feedback via Email. Thank you.</p>
                             <div class="meta">
-                                <span>8:00 - 9:00 AM</span>
-                                <span>Conference Hall 2</span>
+                                <span><i class="mw-micon-Clock-Forward"></i>8:00 - 9:00 AM</span>
+                                <span><i class="mw-micon-Calendar-4"></i>Conference Hall 2</span>
                             </div>
                         </div>
                     </article>
@@ -285,7 +285,7 @@
 
         <section class="pricing" id="pricing">
             <div class="wrap">
-                <h2 class="kicker">Get Your <span>Tickets</span></h2>
+                <h2 class="kicker">Get Your <u>Tickets</u></h2>
                 <div class="tiers">
                     <article class="tier">
                         <div class="cap">

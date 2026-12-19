@@ -230,6 +230,13 @@ img { max-width: 100%; display: block; }
 
 .kicker span { display: inline; }
 
+.schedules h2.kicker u,
+.pricing h2.kicker u {
+    color: rgb(13, 202, 240);
+    text-decoration: underline;
+    text-decoration-color: rgb(13, 202, 240);
+}
+
 .speakers h2.kicker {
     font-size: 52px;
     font-weight: 500;
@@ -371,27 +378,30 @@ img { max-width: 100%; display: block; }
 .days {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
-    gap: 10px;
+    gap: 0;
     margin: 28px 0;
 }
 
 .days button {
-    background: transparent;
+    background: #fff;
     border: 0;
+    border-left: 3px solid rgb(236, 236, 236);
     border-radius: 0;
-    padding: 20px 0;
+    padding: 20px 30px;
     font: inherit;
     font-size: 32px;
     font-weight: 400;
+    line-height: 1.5;
     color: rgb(0, 0, 0);
     text-align: left;
     cursor: pointer;
 }
 
 .days button[aria-selected="true"] {
-    background: transparent;
+    background: #fff;
     color: rgb(13, 202, 240);
     border: 0;
+    border-left: 3px solid rgb(13, 202, 240);
 }
 
 .day { display: none; }
@@ -434,6 +444,24 @@ img { max-width: 100%; display: block; }
 }
 
 .who p { margin: 0; color: var(--muted); font-size: 13px; }
+
+.meta i[class^="mw-micon-"],
+.meta i[class^="mw-micon-"]:before {
+    font-family: icomoon;
+    font-style: normal;
+    font-weight: normal;
+    font-size: 16px;
+    line-height: 1;
+    color: #000;
+}
+
+.meta i[class^="mw-micon-"] {
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    margin-right: 8px;
+    vertical-align: -2px;
+}
 
 .cta {
     position: relative;
