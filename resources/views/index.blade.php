@@ -334,7 +334,7 @@
             <div class="wrap">
                 <h2 class="kicker">Here you go <u>Venue</u></h2>
                 <div class="venue-grid">
-                    <iframe class="map" title="Times Square" src="https://maps.google.com/maps?q=Times+Square,+New+York,+NY&amp;z=14&amp;output=embed"></iframe>
+                    <img class="map" alt="Map of Times Square, New York" src="{{ template_asset('img/map-times-square.jpg') }}">
                     <aside class="venue-card">
                         <h3>Times Square</h3>
                         <div>
