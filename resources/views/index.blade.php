@@ -405,5 +405,41 @@
             });
         }
     </script>
+<script>
+/* mw-menu-close */
+(function () {
+    var root = document.querySelector('.site-header');
+    var btn = document.querySelector('.nav-toggle');
+    var nav = document.querySelector('#site-nav');
+    if (!root || !nav) return;
+    function isOpen() { return nav.classList.contains('open'); }
+    function closeMenu() {
+        nav.classList.remove('open');
+        if (btn) {
+            btn.setAttribute('aria-expanded', 'false');
+            btn.setAttribute('aria-label', 'Menu');
+        }
+    }
+    root.addEventListener('click', function (event) {
+        if (event.target.closest('a')) closeMenu();
+    });
+    document.addEventListener('keydown', function (event) {
+        if (event.key === 'Escape') closeMenu();
+    });
+    document.addEventListener('click', function (event) {
+        if (!isOpen()) return;
+        if (root.contains(event.target)) return;
+        closeMenu();
+    });
+    if (btn) {
+        btn.addEventListener('click', function () {
+            var open = isOpen();
+            btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+            btn.setAttribute('aria-label', open ? 'Close menu' : 'Menu');
+        });
+    }
+})();
+</script>
+
 </body>
 </html>
