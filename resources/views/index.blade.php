@@ -66,20 +66,20 @@
                 <div>
                     <h2 class="kicker">Our <span>Story</span></h2>
                     <p class="lede">The importance of Leadership Conference in 2022</p>
-                    <p>Leadership Event is one-page Bootstrap v5.1.3 CSS layout for your website. Thank you for choosing TemplateMo website where you can instantly download free CSS templates at no cost.</p>
+                    <p>The Leadership Conference brings together founders, executives and rising talent for a week of talks, workshops and connection. Join us to learn from the people shaping tomorrow's organisations.</p>
                     <div class="actions">
-                        <a class="btn" href="#speakers">Lean more</a>
-                        <a class="btn ghost" href="#schedules">Lean more</a>
+                        <a class="btn" href="#speakers">Learn more</a>
+                        <a class="btn ghost" href="#schedules">Learn more</a>
                     </div>
                 </div>
                 <div>
-                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut dolore</p>
+                    <p>Three days of keynotes and hands-on sessions, built for leaders who want to grow their teams and themselves.</p>
                     <div class="attend">
                         <div class="faces">
-                            <img src="{{ template_asset('img/leadership/face-1.jpg') }}" alt="">
-                            <img src="{{ template_asset('img/leadership/face-2.jpg') }}" alt="">
-                            <img src="{{ template_asset('img/leadership/face-3.jpg') }}" alt="">
-                            <img src="{{ template_asset('img/leadership/face-4.jpg') }}" alt="">
+                            <img src="{{ template_asset('img/leadership/face-1.jpg') }}" alt="Attendee">
+                            <img src="{{ template_asset('img/leadership/face-2.jpg') }}" alt="Attendee">
+                            <img src="{{ template_asset('img/leadership/face-3.jpg') }}" alt="Attendee">
+                            <img src="{{ template_asset('img/leadership/face-4.jpg') }}" alt="Attendee">
                         </div>
                         <strong>120+ People are attending with us</strong>
                     </div>
@@ -90,10 +90,10 @@
         <section class="speakers" id="speakers">
             <div class="wrap">
                 <h2 class="kicker">Our <u>Speakers</u></h2>
-                <p class="intro">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut dolore</p>
+                <p class="intro">Meet the founders, coaches and industry leaders taking the stage this year.</p>
                 <div class="speaker-grid">
                     <figure class="speaker featured">
-                        <img src="{{ template_asset('img/leadership/logan.jpg') }}" alt="">
+                        <img src="{{ template_asset('img/leadership/logan.jpg') }}" alt="Logan Wilson">
                         <figcaption>
                             <span class="tag">Featured</span>
                             <strong>Logan Wilson</strong>
@@ -101,28 +101,28 @@
                         </figcaption>
                     </figure>
                     <figure class="speaker">
-                        <img src="{{ template_asset('img/leadership/natalie.jpg') }}" alt="">
+                        <img src="{{ template_asset('img/leadership/natalie.jpg') }}" alt="Natalie">
                         <figcaption>
                             <strong>Natalie</strong>
                             <em>Event Planner</em>
                         </figcaption>
                     </figure>
                     <figure class="speaker">
-                        <img src="{{ template_asset('img/leadership/thomas.jpg') }}" alt="">
+                        <img src="{{ template_asset('img/leadership/thomas.jpg') }}" alt="Thomas">
                         <figcaption>
                             <strong>Thomas</strong>
                             <em>Startup Coach</em>
                         </figcaption>
                     </figure>
                     <figure class="speaker">
-                        <img src="{{ template_asset('img/leadership/isabella.jpg') }}" alt="">
+                        <img src="{{ template_asset('img/leadership/isabella.jpg') }}" alt="Isabella">
                         <figcaption>
                             <strong>Isabella</strong>
                             <em>Event Manager</em>
                         </figcaption>
                     </figure>
                     <figure class="speaker">
-                        <img src="{{ template_asset('img/leadership/samantha.jpg') }}" alt="">
+                        <img src="{{ template_asset('img/leadership/samantha.jpg') }}" alt="Samantha">
                         <figcaption>
                             <strong>Samantha</strong>
                             <em>Top Level Speaker</em>
@@ -147,7 +147,7 @@
                         <img class="shot" src="{{ template_asset('img/leadership/sched-crowd.jpg') }}" alt="">
                         <div>
                             <h3>Startup Development Ideas</h3>
-                            <p>You are free to download any HTML CSS template from TemplateMo website. You can use any template for business purposes. You are not allowed to redistribute the downloadable ZIP file on any other template website. Thank you.</p>
+                            <p>A practical session on turning an early idea into a product customers actually want, with real examples from the field.</p>
                             <div class="meta">
                                 <div class="who">
                                     <img src="{{ template_asset('img/leadership/logan.jpg') }}" alt="">
@@ -162,7 +162,7 @@
                         <img class="shot" src="{{ template_asset('img/leadership/sched-clayton.jpg') }}" alt="">
                         <div>
                             <h3>Introduction to Online Businesses</h3>
-                            <p>Quisque mollis, ante non semper ultricies, nulla sapien sollicitudin augue, id scelerisque nunc turpis nec urna. Class aptent taciti sociosqu ad litora.</p>
+                            <p>The essentials of launching and running a business online, from first sale to a repeatable growth plan.</p>
                             <div class="meta">
                                 <div class="who">
                                     <img src="{{ template_asset('img/leadership/natalie.jpg') }}" alt="">
@@ -177,7 +177,7 @@
                         <img class="shot" src="{{ template_asset('img/leadership/sched-presenter.jpg') }}" alt="">
                         <div>
                             <h3>Bootstrapping Startup</h3>
-                            <p>Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Ut consequat purus posuere tortor efficitur, sit amet dignissim libero aliquam.</p>
+                            <p>How to grow a company on your own terms without outside funding, and the trade-offs that come with it.</p>
                             <div class="meta">
                                 <div class="who">
                                     <img src="{{ template_asset('img/leadership/thomas.jpg') }}" alt="">
@@ -195,7 +195,7 @@
                         <img class="shot" src="{{ template_asset('img/leadership/sched-crowd.jpg') }}" alt="">
                         <div>
                             <h3>Building a famous company</h3>
-                            <p>Quisque mollis, ante non semper ultricies, nulla sapien sollicitudin augue, id scelerisque nunc turpis nec urna. Class aptent taciti sociosqu ad litora torquent per conubia.</p>
+                            <p>What it really takes to build a brand people recognise and trust, from culture to consistent execution.</p>
                             <div class="meta">
                                 <div class="who">
                                     <img src="{{ template_asset('img/leadership/isabella.jpg') }}" alt="">
@@ -210,7 +210,7 @@
                         <img class="shot" src="{{ template_asset('img/leadership/sched-jason.jpg') }}" alt="">
                         <div>
                             <h3>Dev Ops life in corporate</h3>
-                            <p>Quisque mollis, ante non semper ultricies, nulla sapien sollicitudin augue, id scelerisque nunc turpis nec urna. Class aptent taciti sociosqu ad litora torquent per conubia.</p>
+                            <p>A look at how modern engineering teams ship faster and more reliably inside large organisations.</p>
                             <div class="meta">
                                 <div class="who">
                                     <img src="{{ template_asset('img/leadership/samantha.jpg') }}" alt="">
@@ -228,7 +228,7 @@
                         <img class="shot" src="{{ template_asset('img/leadership/sched-crowd.jpg') }}" alt="">
                         <div>
                             <h3>Maintaining a successful business</h3>
-                            <p>Quisque mollis, ante non semper ultricies, nulla sapien sollicitudin augue, id scelerisque nunc turpis nec urna. Class aptent taciti sociosqu.</p>
+                            <p>Keeping momentum after the launch: retaining customers, leading a team and staying resilient through change.</p>
                             <div class="meta">
                                 <div class="who">
                                     <img src="{{ template_asset('img/leadership/isabella.jpg') }}" alt="">
@@ -243,7 +243,7 @@
                         <img class="shot" src="{{ template_asset('img/leadership/sched-jason.jpg') }}" alt="">
                         <div>
                             <h3>Working Life in Corporate Environment</h3>
-                            <p>Quisque mollis, ante non semper ultricies, nulla sapien sollicitudin augue, id scelerisque nunc turpis nec urna.</p>
+                            <p>Navigating careers, communication and well-being in the day-to-day of a busy corporate workplace.</p>
                             <div class="meta">
                                 <div class="who">
                                     <img src="{{ template_asset('img/leadership/samantha.jpg') }}" alt="">
@@ -261,7 +261,7 @@
                         <img class="shot" src="{{ template_asset('img/leadership/sched-party.jpg') }}" alt="">
                         <div>
                             <h3>After Party at the fullest</h3>
-                            <p>There is a plenty of great HTML CSS templates available at TemplateMo.com website for your businesses. You can download, edit and use any template for any purpose. Please let us know your feedback via Email. Thank you.</p>
+                            <p>Wind down with food, music and good company as we celebrate the end of the conference together.</p>
                             <div class="meta">
                                 <span><i class="mw-micon-Clock-Forward"></i>8:00 - 9:00 AM</span>
                                 <span><i class="mw-micon-Calendar-4"></i>Conference Hall 2</span>
@@ -277,7 +277,7 @@
             <div class="wrap">
                 <div>
                     <h2>Become an event speaker?</h2>
-                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut dolore</p>
+                    <p>Have a story worth sharing? Apply to speak and inspire a room full of ambitious leaders.</p>
                 </div>
                 <a class="btn" href="#contact">Register Today</a>
             </div>
